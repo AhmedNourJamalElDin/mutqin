@@ -10,7 +10,7 @@
 
 <br>
 
-[![Open the site](https://img.shields.io/badge/Open%20the%20site-ahmednourjamaleldin.github.io%2FMutqin-2e7d55?style=for-the-badge&logo=githubpages&logoColor=white)](https://ahmednourjamaleldin.github.io/Mutqin/)
+[![Open the site](https://img.shields.io/badge/Open%20the%20site-ahmednourjamaleldin.github.io%2Fmutqin-2e7d55?style=for-the-badge&logo=githubpages&logoColor=white)](https://ahmednourjamaleldin.github.io/mutqin/)
 
 ![free](https://img.shields.io/badge/free-no%20ads-1d3b5a?style=flat-square)
 ![no account](https://img.shields.io/badge/no%20account-needed-1d3b5a?style=flat-square)
@@ -69,7 +69,7 @@ Questions come from selected Islamic-studies texts and are reviewed before they 
 - Progress (read lessons, results, an unfinished quiz) stays in your browser only. No account, no server, no tracking.
 - Five themes; works on phones.
 
-**Open it:** <https://ahmednourjamaleldin.github.io/Mutqin/>
+**Open it:** <https://ahmednourjamaleldin.github.io/mutqin/>
 
 </details>
 
