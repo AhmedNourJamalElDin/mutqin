@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="k" width="84" height="84" patternUnits="userSpaceOnUse">
+      <polygon transform="scale(1.3125)" points="32,3 39.3,14.4 52.5,11.5 49.6,24.7 61,32 49.6,39.3 52.5,52.5 39.3,49.6 32,61 24.7,49.6 11.5,52.5 14.4,39.3 3,32 14.4,24.7 11.5,11.5 24.7,14.4" fill="none" stroke="#e8c46a" stroke-width="1.2"/>
+    </pattern>
+    <radialGradient id="fade" cx="1" cy="0.5" r="0.75"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <mask id="m"><rect width="1200" height="630" fill="url(#fade)"/></mask>
+  </defs>
+  <rect width="1200" height="630" fill="#1d3b5a"/>
+  <rect width="1200" height="630" fill="url(#k)" opacity=".22" mask="url(#m)"/>
+  <g transform="translate(800 135) scale(5.6)" fill="none" stroke="#e8c46a" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="32,3 39.3,14.4 52.5,11.5 49.6,24.7 61,32 49.6,39.3 52.5,52.5 39.3,49.6 32,61 24.7,49.6 11.5,52.5 14.4,39.3 3,32 14.4,24.7 11.5,11.5 24.7,14.4" stroke-width="2.6"/>
+    <path d="M21 33l8 8 14-16" stroke-width="4"/>
+  </g>
+  <g text-anchor="middle" direction="rtl">
+    <text x="420" y="250" font-family="Noto Naskh Arabic" font-weight="700" font-size="150" fill="#f5efe1">مُتقِن</text>
+    <text x="420" y="390" font-family="Noto Naskh Arabic" font-weight="700" font-size="54" fill="#e8c46a">اقرأ الدرس، ثم اختبر فهمك له</text>
+    <text x="420" y="470" font-family="Noto Sans Arabic" font-size="30" fill="#c9d3dc">نصوص علمية مختارة وأسئلة تشرح كل إجابة</text>
+    <text x="420" y="525" font-family="Noto Sans Arabic" font-size="26" fill="#9fb0bf">مجاني · بلا حساب · بلا تتبّع</text>
+  </g>
+</svg>
