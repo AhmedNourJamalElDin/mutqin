@@ -43,7 +43,7 @@
 - **دورات ودروس منظّمة** في مجلدات، مع المؤلف والمصدر الأصلي لكل درس.
 - **بحث سريع** في عناوين الدورات والدروس، أو في نصوص الدروس كلها.
 - **شارات واضحة**: جديد، مُحدَّث، ابدأ هنا، أساسي، مهم، مميز، قريبًا.
-- **يحفظ تقدّمك** في متصفحك وحده: ما قرأته، ونتائجك، واختبارك غير المكتمل. لا حساب ولا خادم، ويمكنك مسحه متى شئت.
+- **يحفظ تقدّمك** في متصفحك وحده: ما قرأته، ونتائجك، واختباراتك غير المكتملة مع قائمة «أكمل من حيث توقفت». لا حساب ولا خادم، ويمكنك مسحه متى شئت.
 - **الإبلاغ عن مشكلة** في أي سؤال أو درس أو دورة برسالة بريد جاهزة.
 - **خمسة مظاهر**: فاتح، ليلي، سِبيا داكن، زمردي، أسود خالص.
 - **يعمل على الهاتف** كما يعمل على الحاسوب.
@@ -67,7 +67,7 @@ Questions come from selected Islamic-studies texts and are reviewed before they 
 - Read the full lesson text, then answer multiple-choice and true/false questions with instant feedback and explanations.
 - Wrong answers come back until you get them right; the result page reviews every question with its explanation.
 - Courses in folders, with author and original source; search titles or all lesson text.
-- Progress (read lessons, results, an unfinished quiz) stays in your browser only. No account, no server, no tracking.
+- Progress (read lessons, results, unfinished quizzes with a "continue where you left off" list) stays in your browser only. No account, no server, no tracking.
 - Report a problem with any question, lesson or course through a pre-filled email.
 - Five themes; works on phones.
 
