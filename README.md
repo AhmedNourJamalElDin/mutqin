@@ -22,9 +22,9 @@
 ---
 
 <div align="center">
-<img src="screens/course.webp" width="72%" alt="صفحة دورة: غلاف ووصف ومؤلف ومصدر، ثم بطاقات الدروس">
+<img src="screens/course-dark.webp" width="72%" alt="صفحة دورة: غلاف ووصف ومؤلف ومصدر، ثم بطاقات الدروس">
 &nbsp;
-<img src="screens/phone.webp" width="22%" alt="قراءة درس على الهاتف">
+<img src="screens/phone-dark.webp" width="22%" alt="قراءة درس على الهاتف">
 </div>
 
 <div dir="rtl">
