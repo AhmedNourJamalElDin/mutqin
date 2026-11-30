@@ -18,6 +18,8 @@
         d.dataset.theme = id
         d.dataset.mantineColorScheme = id === 'light' ? 'light' : 'dark'
       })()
+      // Keep in sync with src/motion.ts: stop cover animations before first paint.
+      try { if (localStorage.getItem('mutqin.motion') === 'off') document.documentElement.dataset.motion = 'off' } catch (e) {}
     </script>
     <title>مُتقِن · اقرأ الدرس، ثم اختبر فهمك له</title>
     <meta name="description" content="دروس من كتب علمية موثوقة، مع أسئلة قصيرة بعد كل درس تشرح كل إجابة. مجاني، بلا حساب." />
@@ -35,8 +37,8 @@
     <meta name="twitter:title" content="مُتقِن · اقرأ الدرس، ثم اختبر فهمك له" />
     <meta name="twitter:description" content="دروس من كتب علمية موثوقة، مع أسئلة قصيرة بعد كل درس تشرح كل إجابة. مجاني، بلا حساب." />
     <meta name="twitter:image" content="https://ahmednourjamaleldin.github.io/mutqin/og.png" />
-    <script type="module" crossorigin src="./assets/index-6w4rcXxP.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D_2Q6F4V.css">
+    <script type="module" crossorigin src="./assets/index-Dm1lnwN-.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BNRYF20F.css">
   </head>
   <body>
     <div id="root"></div>
