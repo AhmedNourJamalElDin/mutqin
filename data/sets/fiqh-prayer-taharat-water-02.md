@@ -1,22 +1,16 @@
-المبحَثُ الثَّاني
-
-أَحْكامُ الأَسآرِ والآبار
-
-
-
-أولاً - أَحْكامُ الأَسآرِ
+# المبحَثُ الثَّاني: أحْكامُ الأَسآرِ والآبار
+\
+\
+## أولاً - أَحْكامُ الأَسآرِ
 
 السؤْرُ لُغَةً: البَقيَّةُ، والفضلةُ.
 
 واصْطِلاحاً: بقيَّةُ الماءِ التي يبُقيْها الشَّاربُ في الإِناءِ بعدَ الشُّرْبِ منه، ويُجمَعُ على أَسآر، ويسُتَعارُ لبقيَّة الطَّعامِ.
+\
+\
+والأَسْآرُ على أَربعَةِ أَنْواعٍ:
 
-- والأَسْآرُ على أَربعَةِ أَنْواعٍ:
-
-<figure class="dg" data-id="f370eed8-4b4b-47db-98ba-4da561ed58e7"><figcaption>أنواع الأسآر وأحكامها</figcaption><svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -14 756 191" width="100%" style="max-width:756px" role="img" direction="rtl"><defs><marker id="dglfvmolu-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--dg-line)"></path></marker></defs><g><path d="M446 36.6C546 36.6 546 97 646 97" fill="none" stroke="var(--dg-line)" stroke-width="1.6" stroke-linecap="round" marker-end="url(#dglfvmolu-arrow)"></path></g><g><path d="M407.6 45C407.6 71 458 71 458 97" fill="none" stroke="var(--dg-line)" stroke-width="1.6" stroke-linecap="round" marker-end="url(#dglfvmolu-arrow)"></path></g><g><path d="M320.4 45C320.4 71 270 71 270 97" fill="none" stroke="var(--dg-line)" stroke-width="1.6" stroke-linecap="round" marker-end="url(#dglfvmolu-arrow)"></path></g><g><path d="M282 36.6C182 36.6 182 97 82 97" fill="none" stroke="var(--dg-line)" stroke-width="1.6" stroke-linecap="round" marker-end="url(#dglfvmolu-arrow)"></path></g><g class="dg-root"><rect x="282" y="0" width="164" height="45" rx="10" fill="var(--dg-root-fill, var(--dg-stroke))" stroke="var(--dg-root-fill, var(--dg-stroke))" stroke-width="1.5"></rect><foreignObject x="282" y="0" width="164" height="45"><div xmlns="http://www.w3.org/1999/xhtml" dir="rtl" style="box-sizing:border-box;width:100%;height:100%;padding:6px 14px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:14.5px;line-height:21px;font-weight:700;font-family:var(--dg-font, var(--ui-font, system-ui, sans-serif));color:var(--dg-root-text, #fff);overflow:hidden;overflow-wrap:anywhere">أنواع الأسآر</div></foreignObject></g><g><rect x="564" y="97" width="164" height="66" rx="10" fill="var(--dg-fill)" stroke="var(--dg-stroke)" stroke-width="1.5"></rect><foreignObject x="564" y="97" width="164" height="66"><div xmlns="http://www.w3.org/1999/xhtml" dir="rtl" style="box-sizing:border-box;width:100%;height:100%;padding:6px 14px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:14.5px;line-height:21px;font-weight:500;font-family:var(--dg-font, var(--ui-font, system-ui, sans-serif));color:var(--dg-text);overflow:hidden;overflow-wrap:anywhere">سؤر طاهر مطهِّر بلا كراهة</div></foreignObject></g><g><rect x="376" y="97" width="164" height="66" rx="10" fill="var(--dg-fill)" stroke="var(--dg-stroke)" stroke-width="1.5"></rect><foreignObject x="376" y="97" width="164" height="66"><div xmlns="http://www.w3.org/1999/xhtml" dir="rtl" style="box-sizing:border-box;width:100%;height:100%;padding:6px 14px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:14.5px;line-height:21px;font-weight:500;font-family:var(--dg-font, var(--ui-font, system-ui, sans-serif));color:var(--dg-text);overflow:hidden;overflow-wrap:anywhere">سؤر طاهر مكروه كراهة تنزيهية</div></foreignObject></g><g><rect x="188" y="97" width="164" height="66" rx="10" fill="var(--dg-fill)" stroke="var(--dg-stroke)" stroke-width="1.5"></rect><foreignObject x="188" y="97" width="164" height="66"><div xmlns="http://www.w3.org/1999/xhtml" dir="rtl" style="box-sizing:border-box;width:100%;height:100%;padding:6px 14px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:14.5px;line-height:21px;font-weight:500;font-family:var(--dg-font, var(--ui-font, system-ui, sans-serif));color:var(--dg-text);overflow:hidden;overflow-wrap:anywhere">سؤر نجس لا يجوز إلا لمضطر</div></foreignObject></g><g><rect x="0" y="97" width="164" height="66" rx="10" fill="var(--dg-fill)" stroke="var(--dg-stroke)" stroke-width="1.5"></rect><foreignObject x="0" y="97" width="164" height="66"><div xmlns="http://www.w3.org/1999/xhtml" dir="rtl" style="box-sizing:border-box;width:100%;height:100%;padding:6px 14px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:14.5px;line-height:21px;font-weight:500;font-family:var(--dg-font, var(--ui-font, system-ui, sans-serif));color:var(--dg-text);overflow:hidden;overflow-wrap:anywhere">سؤر مشكوك في طهوريته</div></foreignObject></g></svg></figure>
-
-
-
-الأَوَّلُ - سؤْرٌ طاهِرٌ مُطهِّرٌ بلا كَراهَةٍ، وهوَ:
+#### الأَوَّلُ - سؤْرٌ طاهِرٌ مُطهِّرٌ بلا كَراهَةٍ، وهوَ:
 
 1- كُلُّ ماءٍ شَربَِ مِنْهُ آدميٌّ ولمَْ يَكُنْ في فمِه نَجاسةٌ، فإِنْ شَربَِ الخَمْرَ ثمَّ شَربَِ مِنْ إِناءٍ فإِنَّ الماءَ يَتنَجَّسُ؛ لنَجاسةِ فمِه مِنَ الخَمْرِ، وسؤْرُ الآدَميِّ طاهِرٌ سواء أَكانَ جُنُباً أَوْ حائِضاً أَوْ كافِراً.
 
@@ -32,7 +26,7 @@
 
 3 - سؤْرُ الفَرَسِ؛ لأَنَّ لحَْمَهُ طاهِرٌ بالاتِّفاقِ، وحرْمَتُهُ للتَّكريمِْ؛ لِكَونِهِ آلة الجِهادِ.
 
-الثَّاني - سؤْرٌ طاهِرٌ مَكْروهٌ استِعْمالُهُ كَراهَةً تَنْزيهيَّةً معَ وجودِ غيرِه مِمَّا لا كَراهَةَ فيهِ، وتَنتَفي الكَراهَةُ عِنْدَ عَدَمِ الماءِ، وهوَ:
+#### الثَّاني - سؤْرٌ طاهِرٌ مَكْروهٌ استِعْمالُهُ كَراهَةً تَنْزيهيَّةً معَ وجودِ غيرِه مِمَّا لا كَراهَةَ فيهِ، وتَنتَفي الكَراهَةُ عِنْدَ عَدَمِ الماءِ، وهوَ:
 
 1 - سؤْرُ الهرَّةِ الأَهليَّةِ؛ لسُقوطِ حُكْمِ النَّجاسَةِ، لعلَّةِ الطَّوافِ المَنْصوصِ عليهِ بقَوْلهِ صلى الله عليه وسلم: «إِنهَّا لَيْسَتْ بِنَجِسَةٍ، إِنهَّا مِنَ الطَّوَّافينَْ عَلَيْكُمْ والطَّوَّافاتِ»(4)، ولأَنهَّا لا تَتَحامى عَنِ النَّجاسَةِ، وَذَلِكَ كَماءٍ غَمَسَ صَغيْرٌ يَدَهُ فيهِ، فإِنَّهُ مَكْروهٌ إِلاَّ إِذا عُلِمَ طَهارَةُ يَدِهِ يَقيْناً.. فتَنتَفي الكَراهَةُ .
 
@@ -44,7 +38,7 @@
 
 ولقَدْ كانَ القِياسُ أَنْ يَكونَ سؤْرُها أَيْضاً نَجِساً، لحرْمَةِ لحَْمِها؛ كسِباعِ البَهائِمِ، لَكِنَّ طَهارَتَهُ استِحْسانٌ؛ لأَنهَّا تَشْرَبُ بِمنْقارهِا وهوَ عَظْمٌ طاهِرٌ، بِخِلافِ سِباعِ البَهائِمِ فإِنهَّا تَشْرَبُ بِلِسانهِا المُبْتَلّ بلُعابهِا النَّجسِ.
 
-الثالث - سؤْرٌ نَجِسٌ لا يَجوزُ استِعْمالُهُ إِلاَّ لِمُضَّطرٍ؛ كالمَيْتةِ، وهو:
+#### الثالث - سؤْرٌ نَجِسٌ لا يَجوزُ استِعْمالُهُ إِلاَّ لِمُضَّطرٍ؛ كالمَيْتةِ، وهو:
 
 1 - ما شَربَِ مِنْهُ خنزيرٌ؛ لنَجاسةِ عَينِه، لِقَوْلِهِ تَعالى: {فَإِنَّهُ رِجْسٌ} [الأنعام: 145].
 
@@ -52,7 +46,7 @@
 
 3 - سؤْرُ سِباعِ البَهائِمِ؛ كالفَهْدِ، والذِّئْبِ، والضَّبُعِ، والنَّمِرِ، والسَّبُعِ، والقرْدِ؛ لتَولُّدِ لعابهِا مِنْ لحَْمِها، ولحَْمُها نجَِسٌ؛ كَلَبَنِها.
 
-الرَّابِعُ - سؤْرٌ مَشْكوكٌ في حُكْمِ طهوريَّتهِ، فلم يُحْكَمِ بكَونِه مُطهِّراً جَزْماً، ولم يُنفَ عَنْهُ الطّهوريَّةُ.
+#### الرَّابِعُ - سؤْرٌ مَشْكوكٌ في حُكْمِ طهوريَّتهِ، فلم يُحْكَمِ بكَونِه مُطهِّراً جَزْماً، ولم يُنفَ عَنْهُ الطّهوريَّةُ.
 
 وهوَ: سؤْرُ البَغلِ والحِمارِ الأَهليِّ. والشَّكٌّ؛ لِتَعارُضِ الخَبرَيْنِ في إِباحَةِ لحَْمِهِ، وهمُا:
 

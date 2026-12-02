@@ -33,7 +33,8 @@
 
 | | |
 |:---:|---|
-| 📖 | **اقرأ** نصّ الدرس كاملًا، بخطّ مريح وصفحة هادئة. |
+| 📖 | **اقرأ** نصّ الدرس كاملًا، بخطّ مريح وصفحة هادئة، مع **معاني الكلمات** (المس الكلمة المعلَّمة) و**مخططات** و**جداول متشابهات** تبيّن بناء الدرس. |
+| 🃏 | **احفظ الأدلة** ببطاقات: على وجهها الموضوع، وعلى ظهرها دليله بنصّه من الدرس مع قائله أو راويه. المس للقلب، واسحب للتالية. |
 | ✍️ | **اختبر نفسك** بأسئلة اختيار من متعدد وصح أو خطأ، مصحَّحة فورًا مع شرح كل إجابة. |
 | 🔁 | **أعد الخطأ**: الأسئلة التي أخطأت فيها تعود إليك حتى تتقنها. |
 | 📊 | **راجع نتيجتك** سؤالًا سؤالًا: إجابتك والإجابة الصحيحة وشرحها. |
@@ -42,6 +43,7 @@
 
 - **دورات ودروس منظّمة** في مجلدات، مع المؤلف والمصدر الأصلي لكل درس.
 - **بحث سريع** في عناوين الدورات والدروس، أو في نصوص الدروس كلها.
+- **معانٍ ومخططات وأدلة** داخل الدرس: كلها مأخوذة من نصّه ومراجَعة قبل نشرها، ولا يُضاف دليل من خارج النص.
 - **شارات واضحة**: جديد، مُحدَّث، ابدأ هنا، أساسي، مهم، مميز، قريبًا.
 - **يحفظ تقدّمك** في متصفحك وحده: ما قرأته، ونتائجك، واختباراتك غير المكتملة مع قائمة «أكمل من حيث توقفت». لا حساب ولا خادم، ويمكنك مسحه متى شئت.
 - **الإبلاغ عن مشكلة** في أي سؤال أو درس أو دورة برسالة بريد جاهزة.
@@ -64,7 +66,9 @@
 **Mutqin** (مُتقِن, "the one who masters") is a free Arabic study site: read a lesson, then take a short quiz on it.
 Questions come from selected Islamic-studies texts and are reviewed before they are published.
 
-- Read the full lesson text, then answer multiple-choice and true/false questions with instant feedback and explanations.
+- Read the full lesson text, with word meanings (tap a marked word), diagrams and comparison tables placed in the text.
+- Evidence cards: a topic on the front, its proof on the back, quoted word for word from the lesson with its narrator. Tap to flip, swipe for the next.
+- Answer multiple-choice and true/false questions with instant feedback and explanations.
 - Wrong answers come back until you get them right; the result page reviews every question with its explanation.
 - Courses in folders, with author and original source; search titles or all lesson text.
 - Progress (read lessons, results, unfinished quizzes with a "continue where you left off" list) stays in your browser only. No account, no server, no tracking.
